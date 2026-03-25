@@ -4,6 +4,8 @@
 # Cache
 [Bb]in
 [Oo]bj
+cache_*
+~$*
 
 ##Template for AL projects for Dynamics 365 Business Central
 #launch.json and settings.json folder
@@ -39,3 +41,8 @@ TestResults.xml
 bcptTestResults.json
 #Build files
 *.al.bak
+.dependencies/
+.buildartifacts/
+.altemplates/
+debug.log
+BuildOutput.txt
